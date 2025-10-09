@@ -1,0 +1,649 @@
+<html lang="en"><head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMS - Secure Your Credentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script></head>
+    <body class="antialiased bg-black text-gray-100 selection:bg-teal-400/20 selection:text-teal-200" style="font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';"><div class="spline-container fixed top-0 w-full h-screen -z-10"><iframe src="https://my.spline.design/radialglass-20RYcJn9wbsEb5QEYkazHjpb" frameborder="0" width="100%" height="100%"></iframe></div>
+      <!-- Scroll Progress -->
+      <div id="scroll-progress" class="fixed top-0 left-0 h-[2px] bg-gradient-to-r from-teal-400 to-cyan-400 w-0 z-[60]" style="width: 0%;"></div>
+    
+      <!-- Header -->
+      <header id="site-header" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md border-b bg-black/70 border-gray-900 transition-transform duration-300 will-change-transform" style="transform: translateY(0px);">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16">
+          <div class="h-full flex items-center justify-between">
+            <!-- Brand -->
+            <a href="#home" class="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-teal-500 rounded-md">
+  <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.2932 11.9774C16.1759 9.03514 18.1298 4.66446 18.1298 4.66446C15.4936 4.64047 12.9105 5.40303 10.718 6.82939L10.7286 6.83318C9.57413 9.97876 9.03203 12.5087 9.30055 16.1502C9.57132 19.8221 12.8069 24.2667 12.8069 24.2667L12.8151 24.289C13.2392 24.0337 13.6347 23.7625 13.9746 23.4789C16.0131 21.7779 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.3906 14.4202 16.2932 11.9774Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M16.4666 9.98601C16.4666 9.98601 21.596 9.33699 26 11.3334C28.1175 12.2933 29.7798 13.6204 30.9149 14.7107L30.92 14.7029C31.6572 17.5844 31.4396 20.7292 30.0845 23.6352C30.0845 23.6352 27.7107 19.586 25.1694 18.401C22.6281 17.2159 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.3905 14.4202 16.2932 11.9773C16.2684 11.3573 16.3357 10.6738 16.4573 9.98113L16.4666 9.98601Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M13.9746 23.4789C11.8918 25.2168 7.71515 26.4899 7.71515 26.4899C8.93912 27.9749 10.5052 29.217 12.3655 30.0844C12.8609 30.3154 13.3632 30.5134 13.8699 30.6791C14.0151 30.6328 14.1603 30.5864 14.3053 30.5399C15.133 30.2741 15.9575 30.0014 16.7635 29.6829C18.3761 29.046 19.9175 28.2253 21.2715 26.9077C22.5979 25.6171 23.8898 23.6366 24.8487 21.9828C25.3286 21.1552 25.7258 20.4079 26.0032 19.8676C26.1418 19.5974 26.2505 19.3789 26.3246 19.2279L26.3599 19.1556C25.9732 18.8502 25.5735 18.5894 25.1695 18.401C22.6281 17.2159 18.0004 18.0003 18.0004 18.0003C18.0004 18.0003 16.0131 21.7778 13.9746 23.4789Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M18.1298 4.66446C18.1298 4.66446 16.1759 9.03514 16.2932 11.9774C16.3906 14.4202 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.0131 21.7779 13.9746 23.4789C11.8918 25.2168 7.7151 26.49 7.7151 26.49C4.54807 22.6477 3.67169 17.1791 5.91629 12.3655C8.19652 7.47555 13.0649 4.61836 18.1298 4.66446Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M18.0004 18.0004C18.0004 18.0004 16.3905 14.4202 16.2932 11.9773C16.1759 9.03508 18.1298 4.6644 18.1298 4.6644C19.9775 4.68122 21.8514 5.08435 23.6353 5.91619C30.3092 9.02827 33.1966 16.9613 30.0845 23.6352C30.0845 23.6352 27.7107 19.586 25.1694 18.401C22.6281 17.2159 18.0004 18.0004 18.0004 18.0004Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M7.71515 26.4899C7.71515 26.4899 11.8918 25.2168 13.9746 23.4789C16.0131 21.7778 18.0004 18.0003 18.0004 18.0003C18.0004 18.0003 22.6281 17.2159 25.1695 18.401C27.7108 19.586 30.0845 23.6352 30.0845 23.6352C26.9725 30.3091 19.0394 33.1965 12.3655 30.0844C10.5052 29.217 8.93912 27.9749 7.71515 26.4899Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg>
+  <span class="text-lg font-medium text-white tracking-tight" style="">CMS</span>
+</a>
+    
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+              <a href="/index.html" data-nav-link="" class="group text-sm font-medium text-gray-300 hover:text-gray-100 transition-colors bg-gradient-to-r from-teal-400 to-teal-400 bg-left-bottom bg-no-repeat bg-[length:0%_2px] group-hover:bg-[length:100%_2px] transition-[background-size] duration-300 text-white" aria-current="page" style="background-size: 100% 2px;">
+                Home
+              </a>
+              <a href="index.html#about" data-nav-link="" class="group text-sm font-medium text-gray-300 hover:text-gray-100 transition-colors bg-gradient-to-r from-teal-400 to-teal-400 bg-left-bottom bg-no-repeat bg-[length:0%_2px] group-hover:bg-[length:100%_2px] transition-[background-size] duration-300" aria-current="false" style="background-size: 0% 2px;">
+                About
+              </a>
+              <a href="index.html#features" data-nav-link="" class="group text-sm font-medium text-gray-300 hover:text-gray-100 transition-colors bg-gradient-to-r from-teal-400 to-teal-400 bg-left-bottom bg-no-repeat bg-[length:0%_2px] group-hover:bg-[length:100%_2px] transition-[background-size] duration-300" aria-current="false" style="background-size: 0% 2px;">
+                Features
+              </a>
+              <a href="certificate.html" data-nav-link="" class="group text-sm font-medium text-gray-300 hover:text-gray-100 transition-colors bg-gradient-to-r from-teal-400 to-teal-400 bg-left-bottom bg-no-repeat bg-[length:0%_2px] group-hover:bg-[length:100%_2px] transition-[background-size] duration-300" aria-current="false" style="background-size: 0% 2px;">
+                Certificates
+              </a>
+              <a href="index.html#contact" data-nav-link="" class="group text-sm font-medium text-gray-300 hover:text-gray-100 transition-colors bg-gradient-to-r from-teal-400 to-teal-400 bg-left-bottom bg-no-repeat bg-[length:0%_2px] group-hover:bg-[length:100%_2px] transition-[background-size] duration-300" aria-current="false" style="background-size: 0% 2px;">
+                Contact
+              </a>
+            </div>
+    
+            <!-- Actions -->
+            <div class="flex items-center gap-3">
+              <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-gray-100 text-black hover:bg-gray-200 transition-all hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-teal-500">
+                Let's Talk
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+              <button id="nav-toggle" aria-expanded="false" aria-controls="mobile-panel" class="md:hidden p-2 rounded-md transition-colors hover:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-5 h-5" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5 hidden" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+              </button>
+            </div>
+          </div>
+        </nav>
+    
+        <!-- Mobile Panel -->
+        <div id="mobile-panel" class="fixed inset-0 z-40 pointer-events-none opacity-0 transition-opacity duration-300">
+          <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" data-close-overlay=""></div>
+          <div class="absolute inset-x-0 top-0 bg-gray-950/95 border-b border-gray-900 px-4 sm:px-6 pt-20 pb-8 translate-y-[-8px] opacity-0 transition-all duration-300">
+            <div class="max-w-7xl mx-auto">
+              <div class="grid gap-4">
+                <a href="#home" data-mobile-link="" class="flex items-center justify-between px-3 py-3 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800 transition-colors">
+                  <span class="text-base font-medium text-gray-100">Home</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 text-gray-400"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+                <a href="#about" data-mobile-link="" class="flex items-center justify-between px-3 py-3 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800 transition-colors">
+                  <span class="text-base font-medium text-gray-100">About</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 text-gray-400"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+                <a href="#features" data-mobile-link="" class="flex items-center justify-between px-3 py-3 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800 transition-colors">
+                  <span class="text-base font-medium text-gray-100">Features</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 text-gray-400"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+                <a href="#certificates" data-mobile-link="" class="flex items-center justify-between px-3 py-3 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800 transition-colors">
+                  <span class="text-base font-medium text-gray-100">Certificates</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 text-gray-400"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+                <a href="#contact" data-mobile-link="" class="flex items-center justify-between px-3 py-3 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800 transition-colors">
+                  <span class="text-base font-medium text-gray-100">Contact</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 text-gray-400"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+              <div class="mt-6 flex items-center gap-3">
+                <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-teal-400 text-black hover:bg-teal-300 transition-all hover:scale-[1.02]">
+                  Start a Project
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-4 h-4"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                </a>
+                <a href="mailto:info@cms.com" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-gray-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail w-4 h-4"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                  info@cms.com
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+    
+      <!-- Hero -->
+  <section id="home" class="relative overflow-hidden pt-24 sm:pt-28 pb-16 bg-[url('https://images.unsplash.com/photo-1529429612778-c8e40ef2f36d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop')] bg-cover bg-center">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <p data-animate="up" data-delay="0" class="text-sm font-medium uppercase tracking-wider text-teal-300/90">Secure. Manage. Verify.</p>
+              <h1 data-animate="left" data-delay="100" class="mt-4 text-4xl sm:text-5xl lg:text-6xl leading-tight font-medium tracking-tight" style="font-family: 'Plus Jakarta Sans', Inter, sans-serif;">
+                The trusted platform for credential management
+              </h1>
+              <p data-animate="up" data-delay="200" class="mt-6 text-lg text-gray-300 max-w-xl">
+                Store, issue, and verify digital credentials securely. Empower your organization with robust access control and certificate management.
+              </p>
+              <div data-animate="up" data-delay="300" class="mt-8 flex flex-col sm:flex-row gap-3">
+                <a href="#features" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-teal-400 text-black hover:bg-teal-300 transition-all hover:scale-[1.02]">
+                  Explore Features
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-5 h-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="#about" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-white/10 text-gray-100 hover:bg-white/15 border border-white/10 transition-all hover:scale-[1.02]">
+                  Learn More
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="play" class="lucide lucide-play w-5 h-5"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg>
+                </a>
+              </div>
+              <div data-animate="up" data-delay="400" class="mt-8 flex items-center gap-6">
+                <div class="flex -space-x-2">
+                  <img src="https://images.unsplash.com/photo-1500649297466-74794c70acfc?w=320&amp;q=80" alt="Avatar" class="w-9 h-9 rounded-full border-2 border-black object-cover">
+                  <img src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/bcaefeee-31cd-4c69-9a33-39ee0ad78c30_320w.jpg" alt="Avatar" class="w-9 h-9 rounded-full border-2 border-black object-cover">
+                  <img src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/468105fe-8942-4e2b-a1a3-7023da9fd488_320w.jpg" alt="Avatar" class="w-9 h-9 rounded-full border-2 border-black object-cover">
+                  <div class="w-9 h-9 rounded-full border-2 border-black bg-teal-400 flex items-center justify-center text-black text-xs font-medium">100+</div>
+                </div>
+                <div>
+                  <p class="text-sm font-medium text-gray-100">Trusted by 100+ organizations</p>
+                  <p class="text-sm text-gray-400">From enterprises to educational institutions</p>
+                </div>
+              </div>
+            </div>
+            <div class="relative">
+              <div data-animate="right" data-delay="150" class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-gray-900/40">
+                <img src="/img/1.png" alt="Credential dashboard" class="w-full h-[460px] object-cover">
+                <!-- Stat Badges -->
+                <div class="absolute top-4 right-4 backdrop-blur-sm rounded-xl p-4 shadow-lg bg-black/80 border border-white/10">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 flex bg-gray-800 rounded-full items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-5 h-5 text-gray-200"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg>
+                    </div>
+                    <div class="">
+                      <p class="text-sm text-gray-300">Credential Issuance</p>
+                      <p class="text-lg font-semibold text-white">+200%</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="absolute bottom-4 left-4 backdrop-blur-sm rounded-xl p-4 shadow-lg bg-black/80 border border-white/10">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 flex bg-gray-800 rounded-full items-center justify-center">
+                      <svg xmlns="http://www.w3.org/200/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users w-5 h-5 text-gray-300"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="">
+                      <p class="text-sm text-gray-300">User Engagement</p>
+                      <p class="text-lg font-semibold text-white">+120%</p>
+                    </div>
+                  </div>
+                  <!-- Mini Chart (wrapped to avoid canvas sizing bug) -->
+                  <div class="mt-3 w-44 h-16">
+                    <div class="w-full h-full">
+                      <canvas id="miniChart" width="352" height="128" style="display: block; box-sizing: border-box; height: 64px; width: 176px;"></canvas>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Partners -->
+          <div class="mt-12 border-t border-white/10 pt-8">
+            <p data-animate="up" data-delay="0" class="text-center text-sm text-gray-400 mb-6">Trusted by leading organizations</p>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6 items-center">
+              <div data-animate="up" data-delay="50" class="flex items-center justify-center gap-2 text-gray-400 hover:text-teal-300 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-5 h-5"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg><span class="text-sm">EduTrust</span>
+              </div>
+              <div data-animate="up" data-delay="100" class="flex items-center justify-center gap-2 text-gray-400 hover:text-teal-300 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" class="lucide lucide-rocket w-5 h-5"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg><span class="text-sm">SecureOrg</span>
+              </div>
+              <div data-animate="up" data-delay="150" class="flex items-center justify-center gap-2 text-gray-400 hover:text-teal-300 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield" class="lucide lucide-shield w-5 h-5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><span class="text-sm">FinCert</span>
+              </div>
+              <div data-animate="up" data-delay="200" class="flex items-center justify-center gap-2 text-gray-400 hover:text-teal-300 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe" class="lucide lucide-globe w-5 h-5"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span class="text-sm">GlobalID</span>
+              </div>
+              <div data-animate="up" data-delay="250" class="flex items-center justify-center gap-2 text-gray-400 hover:text-teal-300 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="diamond" class="lucide lucide-diamond w-5 h-5"><path d="M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"></path></svg><span class="text-sm">CertifyPro</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificate Lookup Section -->
+      <section id="certificate-lookup" class="py-16 bg-gray-950">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-2xl font-semibold text-white mb-6">Find Your Certificate</h2>
+          <form id="certForm" class="space-y-6">
+            <div>
+              <label for="certId" class="block text-sm font-medium text-gray-300 mb-2">Certificate ID</label>
+              <input type="text" id="certId" name="certId" class="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-white/10 focus:outline-none focus:ring-2 focus:ring-teal-400" placeholder="Enter your certificate ID" required>
+            </div>
+            <div>
+              <label for="certType" class="block text-sm font-medium text-gray-300 mb-2">Type</label>
+              <select id="certType" name="certType" class="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-white/10 focus:outline-none focus:ring-2 focus:ring-teal-400" required>
+                <option value="">Select type</option>
+                <option value="course">Course Certification</option>
+                <option value="internship">Internship</option>
+              </select>
+            </div>
+            <div>
+              <label for="institute" class="block text-sm font-medium text-gray-300 mb-2">Institute</label>
+              <select id="institute" name="institute" class="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-white/10 focus:outline-none focus:ring-2 focus:ring-teal-400" required>
+                <option value="">Select institute</option>
+                <!-- Options will be populated by JS -->
+              </select>
+            </div>
+            <button type="submit" class="w-full py-2 rounded-lg bg-teal-400 text-black font-medium hover:bg-teal-300 transition-all">Fetch Certificate</button>
+          </form>
+          <div id="certResult" class="mt-10"></div>
+        </div>
+      </section>
+    
+      
+    
+      <!-- Services/Features -->
+      <section id="features" class="py-20 bg-[radial-gradient(60%_80%_at_50%_0%,rgba(45,212,191,0.08),transparent_70%)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-6">
+            <div>
+              <p data-animate="up" data-delay="0" class="text-sm font-medium uppercase tracking-wider text-teal-300/90">Key Features</p>
+              <h2 data-animate="left" data-delay="100" class="mt-3 text-3xl lg:text-4xl tracking-tight font-medium text-white" style="font-family: 'Plus Jakarta Sans', Inter, sans-serif;">
+                Secure, scalable, and user-friendly
+              </h2>
+            </div>
+            <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-white/10 text-gray-100 hover:bg-white/15 border border-white/10 transition-all hover:scale-[1.02]">
+              Get Started
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+          <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Card 1 -->
+            <div data-animate="up" data-delay="100" class="group relative hover:bg-black/50 transition-colors overflow-hidden bg-black/40 border-white/10 border rounded-xl pt-5 pr-5 pb-5 pl-5 backdrop-blur">
+              <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-teal-400/10 blur-2xl transition-opacity opacity-0 group-hover:opacity-100 pointer-events-none"></div>
+              <div class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock w-5 h-5 text-gray-300"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold">Secure Storage</h3>
+              <p class="mt-2 text-sm text-gray-400">All credentials are encrypted and stored with industry best practices.</p>
+              <ul class="mt-4 space-y-1.5 text-sm text-gray-400">
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> End-to-end encryption</li>
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Compliance ready</li>
+              </ul>
+            </div>
+            <!-- Card 2 -->
+            <div data-animate="up" data-delay="150" class="group relative hover:bg-black/50 transition-colors overflow-hidden bg-black/40 border-white/10 border rounded-xl pt-5 pr-5 pb-5 pl-5 backdrop-blur">
+              <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-cyan-400/10 blur-2xl transition-opacity opacity-0 group-hover:opacity-100 pointer-events-none"></div>
+              <div class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-check" class="lucide lucide-user-check w-5 h-5 text-gray-300"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold">Access Control</h3>
+              <p class="mt-2 text-sm text-gray-400">Granular permissions for users, admins, and organizations.</p>
+              <ul class="mt-4 space-y-1.5 text-sm text-gray-400">
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Role-based access</li>
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Audit logs</li>
+              </ul>
+            </div>
+            <!-- Card 3 -->
+            <div data-animate="up" data-delay="200" class="group relative hover:bg-black/50 transition-colors overflow-hidden bg-black/40 border-white/10 border rounded-xl pt-5 pr-5 pb-5 pl-5 backdrop-blur">
+              <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-emerald-400/10 blur-2xl transition-opacity opacity-0 group-hover:opacity-100 pointer-events-none"></div>
+              <div class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="award" class="lucide lucide-award w-5 h-5 text-gray-300"><circle cx="12" cy="8" r="6"></circle><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path></svg>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold">Certificate Issuance</h3>
+              <p class="mt-2 text-sm text-gray-400">Easily issue, revoke, and verify digital certificates for users and devices.</p>
+              <ul class="mt-4 space-y-1.5 text-sm text-gray-400">
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Digital signatures</li>
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Real-time verification</li>
+              </ul>
+            </div>
+            <!-- Card 4 -->
+            <div data-animate="up" data-delay="250" class="group relative hover:bg-black/50 transition-colors overflow-hidden bg-black/40 border-white/10 border rounded-xl pt-5 pr-5 pb-5 pl-5 backdrop-blur">
+              <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-fuchsia-400/10 blur-2xl transition-opacity opacity-0 group-hover:opacity-100 pointer-events-none"></div>
+              <div class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bar-chart-3" class="lucide lucide-bar-chart-3 w-5 h-5 text-gray-300"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold">Analytics &amp; Reporting</h3>
+              <p class="mt-2 text-sm text-gray-400">Gain insights into credential usage, access patterns, and compliance.</p>
+              <ul class="mt-4 space-y-1.5 text-sm text-gray-400">
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Usage dashboards</li>
+                <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-teal-300"><path d="M20 6 9 17l-5-5"></path></svg> Exportable reports</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      
+    
+      
+    
+      <!-- Footer -->
+      <footer class="border-t border-white/10 bg-gray-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="grid md:grid-cols-4 gap-8">
+            <div class="md:col-span-2">
+            <a href="#home" class="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-teal-500 rounded-md">
+  <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.2932 11.9774C16.1759 9.03514 18.1298 4.66446 18.1298 4.66446C15.4936 4.64047 12.9105 5.40303 10.718 6.82939L10.7286 6.83318C9.57413 9.97876 9.03203 12.5087 9.30055 16.1502C9.57132 19.8221 12.8069 24.2667 12.8069 24.2667L12.8151 24.289C13.2392 24.0337 13.6347 23.7625 13.9746 23.4789C16.0131 21.7779 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.3906 14.4202 16.2932 11.9774Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M16.4666 9.98601C16.4666 9.98601 21.596 9.33699 26 11.3334C28.1175 12.2933 29.7798 13.6204 30.9149 14.7107L30.92 14.7029C31.6572 17.5844 31.4396 20.7292 30.0845 23.6352C30.0845 23.6352 27.7107 19.586 25.1694 18.401C22.6281 17.2159 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.3905 14.4202 16.2932 11.9773C16.2684 11.3573 16.3357 10.6738 16.4573 9.98113L16.4666 9.98601Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M13.9746 23.4789C11.8918 25.2168 7.71515 26.4899 7.71515 26.4899C8.93912 27.9749 10.5052 29.217 12.3655 30.0844C12.8609 30.3154 13.3632 30.5134 13.8699 30.6791C14.0151 30.6328 14.1603 30.5864 14.3053 30.5399C15.133 30.2741 15.9575 30.0014 16.7635 29.6829C18.3761 29.046 19.9175 28.2253 21.2715 26.9077C22.5979 25.6171 23.8898 23.6366 24.8487 21.9828C25.3286 21.1552 25.7258 20.4079 26.0032 19.8676C26.1418 19.5974 26.2505 19.3789 26.3246 19.2279L26.3599 19.1556C25.9732 18.8502 25.5735 18.5894 25.1695 18.401C22.6281 17.2159 18.0004 18.0003 18.0004 18.0003C18.0004 18.0003 16.0131 21.7778 13.9746 23.4789Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M18.1298 4.66446C18.1298 4.66446 16.1759 9.03514 16.2932 11.9774C16.3906 14.4202 18.0004 18.0004 18.0004 18.0004C18.0004 18.0004 16.0131 21.7779 13.9746 23.4789C11.8918 25.2168 7.7151 26.49 7.7151 26.49C4.54807 22.6477 3.67169 17.1791 5.91629 12.3655C8.19652 7.47555 13.0649 4.61836 18.1298 4.66446Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M18.0004 18.0004C18.0004 18.0004 16.3905 14.4202 16.2932 11.9773C16.1759 9.03508 18.1298 4.6644 18.1298 4.6644C19.9775 4.68122 21.8514 5.08435 23.6353 5.91619C30.3092 9.02827 33.1966 16.9613 30.0845 23.6352C30.0845 23.6352 27.7107 19.586 25.1694 18.401C22.6281 17.2159 18.0004 18.0004 18.0004 18.0004Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M7.71515 26.4899C7.71515 26.4899 11.8918 25.2168 13.9746 23.4789C16.0131 21.7778 18.0004 18.0003 18.0004 18.0003C18.0004 18.0003 22.6281 17.2159 25.1695 18.401C27.7108 19.586 30.0845 23.6352 30.0845 23.6352C26.9725 30.3091 19.0394 33.1965 12.3655 30.0844C10.5052 29.217 8.93912 27.9749 7.71515 26.4899Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg>
+  <span class="text-lg font-medium text-white tracking-tight" style="">CMS</span>
+</a>
+              <p class="mt-3 text-sm text-gray-400 max-w-md">A secure, scalable platform for managing digital credentials and certificates.</p>
+              <div class="mt-4 flex items-center gap-3">
+                <a href="mailto:info@cms.com" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-gray-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail w-4 h-4"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg> info@cms.com
+                </a>
+                <span class="text-gray-700">•</span>
+                <a href="#contact" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-gray-200">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin w-4 h-4"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Global
+                </a>
+              </div>
+            </div>
+            <div>
+              <p class="text-sm font-medium text-gray-300">Navigate</p>
+              <ul class="mt-3 space-y-2 text-sm text-gray-400">
+                <li><a href="#about" class="hover:text-teal-300">About</a></li>
+                <li><a href="#features" class="hover:text-teal-300">Features</a></li>
+                <li><a href="#certificates" class="hover:text-teal-300">Certificates</a></li>
+                <li><a href="#contact" class="hover:text-teal-300">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-sm font-medium text-gray-300">Legal</p>
+              <ul class="mt-3 space-y-2 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-teal-300">Privacy</a></li>
+                <li><a href="#" class="hover:text-teal-300">Terms</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+            <p>© <span id="year">2025</span> Credential Management System. All rights reserved.</p>
+            <div class="flex items-center gap-3">
+              <a href="#" class="hover:text-teal-300">LinkedIn</a>
+              <a href="#" class="hover:text-teal-300">Twitter</a>
+              <a href="#" class="hover:text-teal-300">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    
+      <!-- Toast -->
+      <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-[70] px-4 py-2 rounded-full text-sm font-medium bg-gray-100 text-black shadow-lg opacity-0 translate-y-2 transition-all"></div>
+    
+      <!-- Scripts -->
+      <script>
+        // Icons
+        document.addEventListener('DOMContentLoaded', () => {
+          if (window.lucide) lucide.createIcons();
+        });
+    
+        // Smooth anchor scroll
+        function smoothScrollTo(target) {
+          const el = document.querySelector(target);
+          if (!el) return;
+          const headerOffset = document.getElementById('site-header').offsetHeight;
+          const elementPosition = el.getBoundingClientRect().top + window.pageYOffset;
+          const offsetPosition = elementPosition - headerOffset + 1;
+          window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+        }
+    
+        // Scroll progress
+        const progressEl = document.getElementById('scroll-progress');
+        const onScrollProgress = () => {
+          const h = document.documentElement;
+          const scrollTop = h.scrollTop || document.body.scrollTop;
+          const scrollHeight = h.scrollHeight - h.clientHeight;
+          const pct = Math.min(100, Math.max(0, (scrollTop / scrollHeight) * 100));
+          progressEl.style.width = pct + '%';
+        };
+        document.addEventListener('scroll', onScrollProgress, { passive: true });
+    
+        // Header show/hide on scroll
+        const header = document.getElementById('site-header');
+        let lastY = window.pageYOffset;
+        let ticking = false;
+        function handleHeader() {
+          const y = window.pageYOffset;
+          const down = y > lastY && y > 80;
+          header.style.transform = down ? 'translateY(-100%)' : 'translateY(0)';
+          lastY = y;
+          ticking = false;
+        }
+        document.addEventListener('scroll', () => {
+          if (!ticking) {
+            window.requestAnimationFrame(handleHeader);
+            ticking = true;
+          }
+        }, { passive: true });
+    
+        // Mobile panel
+        const toggleBtn = document.getElementById('nav-toggle');
+        const mobilePanel = document.getElementById('mobile-panel');
+        const panelInner = mobilePanel.querySelector('div.absolute.inset-x-0.top-0');
+        const overlay = mobilePanel.querySelector('[data-close-overlay]');
+    
+        function openMobile() {
+          mobilePanel.classList.remove('pointer-events-none');
+          mobilePanel.classList.add('pointer-events-auto');
+          mobilePanel.style.opacity = '1';
+          panelInner.style.transform = 'translateY(0)';
+          panelInner.style.opacity = '1';
+          toggleBtn.setAttribute('aria-expanded', 'true');
+          toggleBtn.querySelector('[data-lucide="menu"]').classList.add('hidden');
+          toggleBtn.querySelector('[data-lucide="x"]').classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        }
+        function closeMobile() {
+          mobilePanel.style.opacity = '0';
+          panelInner.style.transform = 'translateY(-8px)';
+          panelInner.style.opacity = '0';
+          toggleBtn.setAttribute('aria-expanded', 'false');
+          toggleBtn.querySelector('[data-lucide="menu"]').classList.remove('hidden');
+          toggleBtn.querySelector('[data-lucide="x"]').classList.add('hidden');
+          setTimeout(() => {
+            mobilePanel.classList.remove('pointer-events-auto');
+            mobilePanel.classList.add('pointer-events-none');
+            document.body.style.overflow = '';
+          }, 250);
+        }
+        toggleBtn.addEventListener('click', () => {
+          const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+          expanded ? closeMobile() : openMobile();
+        });
+        overlay.addEventListener('click', closeMobile);
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') closeMobile();
+        });
+        // Close on resize to desktop
+        window.addEventListener('resize', () => {
+          if (window.innerWidth >= 768) closeMobile();
+        });
+    
+        // Mobile link click closes panel + smooth scroll
+        document.querySelectorAll('[data-mobile-link]').forEach(a => {
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            const href = a.getAttribute('href');
+            closeMobile();
+            setTimeout(() => smoothScrollTo(href), 220);
+          });
+        });
+    
+        // Desktop nav smooth scroll
+        document.querySelectorAll('[data-nav-link]').forEach(a => {
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            smoothScrollTo(a.getAttribute('href'));
+          });
+        });
+    
+        // Active link highlighting
+        const sections = Array.from(document.querySelectorAll('section[id]'));
+        const navLinks = Array.from(document.querySelectorAll('[data-nav-link]'));
+    
+        function setActive(id) {
+          navLinks.forEach(link => {
+            const match = link.getAttribute('href') === '#' + id;
+            link.setAttribute('aria-current', match ? 'page' : 'false');
+            link.style.backgroundSize = match ? '100% 2px' : '0% 2px';
+            link.classList.toggle('text-white', match);
+          });
+        }
+    
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) setActive(entry.target.id);
+          });
+        }, { threshold: 0.5, rootMargin: '-20% 0px -20% 0px' });
+        sections.forEach(sec => observer.observe(sec));
+    
+        // Element entrance animations
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const animated = document.querySelectorAll('[data-animate]');
+        animated.forEach((el) => {
+          const type = el.getAttribute('data-animate');
+          const delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+          el.style.opacity = '0';
+          el.style.transform = type === 'left' ? 'translateX(-16px)' :
+                               type === 'right' ? 'translateX(16px)' :
+                               'translateY(16px)';
+          el.style.transition = prefersReduced ? 'opacity 300ms ease-out' : 'opacity 600ms cubic-bezier(.2,.8,.2,1), transform 600ms cubic-bezier(.2,.8,.2,1)';
+          const io = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                setTimeout(() => {
+                  el.style.opacity = '1';
+                  el.style.transform = 'translateX(0) translateY(0)';
+                }, prefersReduced ? 0 : delay);
+                obs.unobserve(el);
+              }
+            });
+          }, { threshold: 0.2 });
+          io.observe(el);
+        });
+    
+        // Mini chart
+        function initMiniChart() {
+          const ctx = document.getElementById('miniChart');
+          if (!ctx) return;
+          const c = ctx.getContext('2d');
+          const gradient = c.createLinearGradient(0, 0, 0, 64);
+          gradient.addColorStop(0, 'rgba(45,212,191,0.35)');
+          gradient.addColorStop(1, 'rgba(45,212,191,0.0)');
+          new Chart(ctx, {
+            type: 'line',
+            data: {
+              labels: Array.from({ length: 12 }, (_, i) => i + 1),
+              datasets: [{
+                data: [3,4,3,5,6,8,7,9,10,12,11,13],
+                borderColor: '#5eead4',
+                backgroundColor: gradient,
+                tension: 0.35,
+                pointRadius: 0,
+                fill: true,
+                borderWidth: 2
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { display: false }, tooltip: { enabled: false } },
+              scales: { x: { display: false }, y: { display: false } },
+              elements: { line: { borderJoinStyle: 'round' } }
+            }
+          });
+        }
+        window.addEventListener('load', initMiniChart);
+    
+        // Form handler + toast
+        const form = document.getElementById('contact-form');
+        const toast = document.getElementById('toast');
+        function showToast(message) {
+          toast.textContent = message;
+          toast.classList.remove('opacity-0', 'translate-y-2');
+          toast.classList.add('opacity-100', 'translate-y-0');
+          setTimeout(() => {
+            toast.classList.add('opacity-0', 'translate-y-2');
+            toast.classList.remove('opacity-100', 'translate-y-0');
+          }, 2200);
+        }
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const data = new FormData(form);
+          const name = data.get('name');
+          showToast('Thanks, ' + (name || 'there') + '! We\'ll be in touch shortly.');
+          form.reset();
+        });
+    
+        // Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    
+        // Patch truncated markup (safety)
+        document.addEventListener('DOMContentLoaded', () => {
+          // 1) Remove any accidental <img> without src in About gallery
+          document.querySelectorAll('#about .grid img:not([src])').forEach(img => img.remove());
+    
+          // 2) Remove stray "div>" text node from the Work section, if present
+          const workSection = document.getElementById('work');
+          if (workSection) {
+            const walker = document.createTreeWalker(workSection, NodeFilter.SHOW_TEXT, null);
+            const toRemove = [];
+            let node;
+            while ((node = walker.nextNode())) {
+              if (node.nodeValue && node.nodeValue.trim() === 'div>') toRemove.push(node);
+            }
+            toRemove.forEach(n => n.parentNode && n.parentNode.removeChild(n));
+          }
+    
+          // 3) Fix the gray color class typo for the "-36%" stat
+          const ttvSpan = Array.from(document.querySelectorAll('#work span')).find(el => el.textContent.trim() === '-36%');
+          if (ttvSpan) ttvSpan.classList.add('text-gray-200', 'font-medium');
+        });
+      </script>
+    
+    <script>
+    // Example institutes (replace with dynamic if needed)
+    const institutes = ["Nivenza Academy", "Tech Institute", "Global Skills"];
+    const instituteSelect = document.getElementById('institute');
+    institutes.forEach(inst => {
+      const opt = document.createElement('option');
+      opt.value = inst;
+      opt.textContent = inst;
+      instituteSelect.appendChild(opt);
+    });
+
+    // Fetch certificate details from JSON and show image
+    document.getElementById('certForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const certId = document.getElementById('certId').value.trim();
+      const certType = document.getElementById('certType').value;
+      const institute = document.getElementById('institute').value;
+      const resultDiv = document.getElementById('certResult');
+      resultDiv.innerHTML = '';
+
+      // Fetch JSON (assume certificates.json is in the same folder)
+      try {
+        const res = await fetch('certificates.json');
+        const data = await res.json();
+        // Find certificate
+        const cert = data.find(c =>
+          c.id === certId &&
+          c.type === certType &&
+          c.institute === institute
+        );
+        if (!cert) {
+          resultDiv.innerHTML = `<div class="text-red-400 font-medium">Certificate not found. Please check your details.</div>`;
+          return;
+        }
+        // Show details and image
+        resultDiv.innerHTML = `
+          <div class="bg-gray-900 rounded-xl p-6 border border-white/10">
+            <h3 class="text-xl font-semibold text-teal-300 mb-2">${cert.title}</h3>
+            <p class="text-gray-300 mb-2"><strong>Holder:</strong> ${cert.name}</p>
+            <p class="text-gray-400 mb-2"><strong>Institute:</strong> ${cert.institute}</p>
+            <p class="text-gray-400 mb-2"><strong>Type:</strong> ${cert.type}</p>
+            <p class="text-gray-400 mb-2"><strong>Date:</strong> ${cert.date}</p>
+            <img src="certificate/${cert.image}" alt="Certificate Image" class="mt-4 w-full max-w-md rounded-lg border border-white/10">
+          </div>
+        `;
+      } catch (err) {
+        resultDiv.innerHTML = `<div class="text-red-400 font-medium">Error fetching certificate data.</div>`;
+      }
+    });
+    </script>
+    </body></html>
+    
